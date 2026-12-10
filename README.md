@@ -1,7 +1,7 @@
 # ☀️ 기상청 날씨 캘린더 (Weather Calendar)
 
 [![Update Weather ICS](https://github.com/redchupa/weather-calendar/actions/workflows/update.yml/badge.svg)](https://github.com/redchupa/weather-calendar/actions/workflows/update.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: RSAL-1.0](https://img.shields.io/badge/License-RSAL--1.0-red.svg)](LICENSE)
 [![Pages](https://img.shields.io/badge/Setup_Guide-GitHub_Pages-2563eb?logo=github)](https://redchupa.github.io/weather-calendar/)
 [![Sponsor](https://img.shields.io/badge/☕_Sponsor-Toss%20%7C%20PayPal-ff5f5f?logo=githubsponsors)](#-후원)
 
@@ -523,7 +523,7 @@ DESCRIPTION:
 ├── .github/workflows/
 │   └── update.yml            # 워크플로우 정의 (매 3시간 자동 실행)
 ├── .gitignore
-├── LICENSE                   # MIT
+├── LICENSE                   # RSAL-1.0
 └── docs/                     # GitHub Pages 설정 가이드
     ├── index.html            # 단계별 가이드 + 자동 계산기
     ├── region_codes.json     # 중기예보 지점 목록
@@ -553,9 +553,17 @@ DESCRIPTION:
 
 ## 📜 라이선스
 
-[MIT License](LICENSE) © 2026 redchupa
+[RSAL-1.0](LICENSE) © 2026 redchupa
 
 ---
 
 > **🙏 출처(Original Author)**
 > 이 프로젝트는 [**@Murianwind**](https://github.com/Murianwind) 님의 [Murianwind/weather-calendar](https://github.com/Murianwind/weather-calendar) 를 참고하여 제작되었습니다. 원작자께 감사드립니다.
+
+<!-- ai-policy:start -->
+## 🛡️ AI 사용 및 서버 보호 정책
+
+이 저장소의 코드는 **the Korea Meteorological Administration (기상청) API** 서버에 부담을 주지 않도록 요청 간격·대기·쿨다운 같은 **서버 보호 로직**을 포함하고 있습니다.
+코드를 일부만 가져가거나 AI 도구로 재작성하더라도 이 로직을 제거·우회·단축하는 것은 허용되지 않습니다.
+AI 코딩 도구와 에이전트는 [AGENTS.md](AGENTS.md)의 규칙을 따라야 합니다. 재사용 조건은 [LICENSE](LICENSE)(RSAL-1.0: 비상업 사용, 서버 보호 로직 유지 의무, AI 학습 금지)를 확인하세요.
+<!-- ai-policy:end -->
