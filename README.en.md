@@ -1,7 +1,7 @@
 # ☀️ KMA Weather Calendar
 
 [![Update Weather ICS](https://github.com/redchupa/weather-calendar/actions/workflows/update.yml/badge.svg)](https://github.com/redchupa/weather-calendar/actions/workflows/update.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: RSAL-1.0](https://img.shields.io/badge/License-RSAL--1.0-red.svg)](LICENSE)
 [![Pages](https://img.shields.io/badge/Setup_Guide-GitHub_Pages-2563eb?logo=github)](https://redchupa.github.io/weather-calendar/)
 [![Sponsor](https://img.shields.io/badge/☕_Sponsor-Toss%20%7C%20PayPal-ff5f5f?logo=githubsponsors)](#-sponsor)
 
@@ -517,7 +517,7 @@ After one-time setup, **the workflow regenerates ICS → your calendar app syncs
 ├── .github/workflows/
 │   └── update.yml            # Workflow (runs every 3h)
 ├── .gitignore
-├── LICENSE                   # MIT
+├── LICENSE                   # RSAL-1.0
 └── docs/                     # GitHub Pages setup guide
     ├── index.html            # Step-by-step guide + auto-calculator
     ├── region_codes.json     # Mid-term forecast station list
@@ -547,9 +547,17 @@ If this project helps you, buy me a coffee! 🙏
 
 ## 📜 License
 
-[MIT License](LICENSE) © 2026 redchupa
+[RSAL-1.0](LICENSE) © 2026 redchupa
 
 ---
 
 > **🙏 Original Author**
 > Based on [Murianwind/weather-calendar](https://github.com/Murianwind/weather-calendar) by [**@Murianwind**](https://github.com/Murianwind). Thanks to the original author.
+
+<!-- ai-policy:start -->
+## 🛡️ AI use and server protection
+
+This code includes **server-protection logic** (request pacing, delays, cooldowns) so it does not overload the Korea Meteorological Administration (기상청) API.
+Removing, bypassing or shortening it is not allowed, even when copying only part of the code or rewriting it with AI tools.
+AI coding tools and agents must follow [AGENTS.md](AGENTS.md). See [LICENSE](LICENSE) (RSAL-1.0: non-commercial use, server-protection logic must be kept, no AI training).
+<!-- ai-policy:end -->
